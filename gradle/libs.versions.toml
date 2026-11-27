@@ -1,0 +1,9 @@
+[versions]
+mps = "2026.1.2"
+
+[libraries]
+mps = { module = "com.jetbrains:mps", version.ref = "mps" }
+jbr = { module = "com.jetbrains.mps:mps-jbr", version.ref = "mps" }
+
+[plugins]
+mps = { id = "com.specificlanguages.mps", version = "2.1.2" }

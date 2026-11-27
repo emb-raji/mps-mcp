@@ -1,0 +1,11 @@
+source_gen/
+source_gen.caches/
+classes_gen/
+test_gen/
+test_gen.caches/
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+.mps/workspace.xml

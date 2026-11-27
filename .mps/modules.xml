@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MPSProject">
+    <projectModules>
+      <modulePath path="$PROJECT_DIR$/languages/com.specificlanguages.mcptools/com.specificlanguages.mcptools.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.specificlanguages.mcptools.build/com.specificlanguages.mcptools.build.msd" folder="build" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.specificlanguages.mcptools.runtime/com.specificlanguages.mcptools.runtime.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.specificlanguages.mcptools.sandbox/com.specificlanguages.mcptools.sandbox.msd" folder="sandbox" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.specificlanguages.mcptools.stubs/com.specificlanguages.mcptools.stubs.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.specificlanguages.mcptools.testing/com.specificlanguages.mcptools.testing.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/com.specificlanguages.mcptools.tests.build/com.specificlanguages.mcptools.tests.build.msd" folder="build" />
+      <modulePath path="$PROJECT_DIR$/solutions/test.com.specificlanguages.mcptools/test.com.specificlanguages.mcptools.msd" folder="tests" />
+    </projectModules>
+  </component>
+</project>
