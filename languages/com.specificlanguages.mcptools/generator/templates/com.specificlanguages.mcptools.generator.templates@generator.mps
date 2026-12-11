@@ -23,6 +23,7 @@
     <import index="tpek" ref="r:00000000-0000-4000-0000-011c895902c0(jetbrains.mps.baseLanguage.behavior)" />
     <import index="90d" ref="r:421d64ed-8024-497f-aeab-8bddeb389dd2(jetbrains.mps.lang.extension.methods)" />
     <import index="wpo8" ref="r:8d7b7a9e-5022-4015-be4e-b538504ec64b(com.specificlanguages.mcptools.typesystem)" />
+    <import index="zqge" ref="r:59e90602-6655-4552-86eb-441a42a9a0e4(jetbrains.mps.lang.text.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -528,10 +529,20 @@
                       <node concept="2YIFZM" id="vgSB9XS9jA" role="37wK5m">
                         <ref role="1Pybhc" to="zdap:~StringUtil" resolve="StringUtil" />
                         <ref role="37wK5l" to="zdap:~StringUtil.notNullize(java.lang.String)" resolve="notNullize" />
-                        <node concept="2OqwBi" id="22YFFfXx6Nb" role="37wK5m">
-                          <node concept="30H73N" id="22YFFfXx6N9" role="2Oq$k0" />
-                          <node concept="3TrcHB" id="22YFFfXx6Na" role="2OqNvi">
-                            <ref role="3TsBF5" to="ljc3:22YFFfWZiZD" resolve="description" />
+                        <node concept="2OqwBi" id="4VF3Ts5C12$" role="37wK5m">
+                          <node concept="2OqwBi" id="4VF3Ts5BXUV" role="2Oq$k0">
+                            <node concept="2OqwBi" id="22YFFfXx6Nb" role="2Oq$k0">
+                              <node concept="30H73N" id="22YFFfXx6N9" role="2Oq$k0" />
+                              <node concept="3TrEf2" id="4VF3Ts5BXj4" role="2OqNvi">
+                                <ref role="3Tt5mk" to="ljc3:4VF3Ts5AoyR" resolve="description" />
+                              </node>
+                            </node>
+                            <node concept="3Tsc0h" id="4VF3Ts5BYEw" role="2OqNvi">
+                              <ref role="3TtcxE" to="zqge:2cLqkTm6weS" resolve="lines" />
+                            </node>
+                          </node>
+                          <node concept="liA8E" id="4VF3Ts5C3v2" role="2OqNvi">
+                            <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />
                           </node>
                         </node>
                       </node>
@@ -1065,7 +1076,7 @@
         <node concept="XkiVB" id="22YFFfX0SCA" role="3cqZAp">
           <ref role="37wK5l" to="53z7:5Wu2yrSj9e7" resolve="AbstractToolGroup" />
           <node concept="Xl_RD" id="22YFFfX0SCB" role="37wK5m">
-            <property role="Xl_RC" value="prefix" />
+            <property role="Xl_RC" value="name" />
             <node concept="17Uvod" id="22YFFfX0T1W" role="lGtFl">
               <property role="P4ACc" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1070475926800/1070475926801" />
               <property role="2qtEX9" value="value" />
@@ -1075,7 +1086,7 @@
                     <node concept="2OqwBi" id="22YFFfXx6N2" role="3cqZAk">
                       <node concept="30H73N" id="22YFFfXx6N0" role="2Oq$k0" />
                       <node concept="3TrcHB" id="22YFFfXx6N1" role="2OqNvi">
-                        <ref role="3TsBF5" to="ljc3:22YFFfWZiZL" resolve="prefix" />
+                        <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
                       </node>
                     </node>
                   </node>

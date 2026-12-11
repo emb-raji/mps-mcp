@@ -6,6 +6,7 @@
   </languages>
   <imports>
     <import index="tpee" ref="r:00000000-0000-4000-0000-011c895902ca(jetbrains.mps.baseLanguage.structure)" />
+    <import index="zqge" ref="r:59e90602-6655-4552-86eb-441a42a9a0e4(jetbrains.mps.lang.text.structure)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
   </imports>
   <registry>
@@ -65,7 +66,7 @@
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>
     <node concept="1TJgyi" id="22YFFfWZiZD" role="1TKVEl">
-      <property role="TrG5h" value="description" />
+      <property role="TrG5h" value="description_str" />
       <property role="IQ2nx" value="2359515342855548905" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
@@ -87,6 +88,13 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <property role="IQ2ns" value="2359515342855548908" />
       <ref role="20lvS9" node="5geEY1NJq_p" resolve="QueryFunction_McpTool_Execute" />
+    </node>
+    <node concept="1TJgyj" id="4VF3Ts5AoyR" role="1TKVEi">
+      <property role="IQ2ns" value="5686656095793809591" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="description" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="zqge:2cLqkTm6vgh" resolve="Text" />
     </node>
   </node>
   <node concept="1TIwiD" id="5geEY1NJq_p">
@@ -172,6 +180,9 @@
       <property role="TrG5h" value="prefix" />
       <property role="IQ2nx" value="2359515342855548913" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+    <node concept="PrWs8" id="2poH57HDkWf" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>
   </node>
   <node concept="1TIwiD" id="22YFFfWZiZM">

@@ -105,7 +105,8 @@
       </concept>
       <concept id="6056967529362586057" name="com.specificlanguages.mcptools.structure.McpTool" flags="ng" index="BHt8D">
         <property id="2359515342855548906" name="requiredAccess" index="3sgS5p" />
-        <property id="2359515342855548905" name="description" index="3sgS5q" />
+        <property id="2359515342855548905" name="description_str" index="3sgS5q" />
+        <child id="5686656095793809591" name="description" index="1bsCsw" />
         <child id="2359515342855548907" name="parameter" index="3sgS5o" />
         <child id="2359515342855548908" name="body" index="3sgS5v" />
       </concept>
@@ -130,17 +131,29 @@
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
+      </concept>
+    </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
       <concept id="1162935959151" name="jetbrains.mps.baseLanguage.collections.structure.GetSizeOperation" flags="nn" index="34oBXx" />
     </language>
   </registry>
   <node concept="3sgS53" id="22YFFfX9fju">
     <property role="3sgS52" value="test" />
+    <property role="TrG5h" value="Arche" />
   </node>
   <node concept="BHt8D" id="22YFFfX9fjv">
     <property role="TrG5h" value="echo" />
     <property role="3sgS5p" value="22YFFfWZiZy/none" />
-    <property role="3sgS5q" value="Returns the text, repeated." />
+    <property role="3sgS5q" value="R" />
     <node concept="BGKaV" id="22YFFfX9fjw" role="3sgS5o">
       <property role="TrG5h" value="text" />
       <property role="3sgS5s" value="The text to return." />
@@ -202,6 +215,22 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="4VF3Ts5DZw6" role="1bsCsw">
+      <node concept="1PaTwC" id="4VF3Ts5DZwy" role="1PaQFQ">
+        <node concept="3oM_SD" id="4VF3Ts5DZwz" role="1PaTwD">
+          <property role="3oM_SC" value="Returns" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZw$" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZwA" role="1PaTwD">
+          <property role="3oM_SC" value="text," />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZwB" role="1PaTwD">
+          <property role="3oM_SC" value="repeated." />
         </node>
       </node>
     </node>
@@ -324,11 +353,34 @@
         </node>
       </node>
     </node>
+    <node concept="1Pa9Pv" id="4VF3Ts5DZQo" role="1bsCsw">
+      <node concept="1PaTwC" id="4VF3Ts5DZQp" role="1PaQFQ">
+        <node concept="3oM_SD" id="4VF3Ts5DZQq" role="1PaTwD">
+          <property role="3oM_SC" value="Quote" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZQt" role="1PaTwD">
+          <property role="3oM_SC" value="&quot;" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZQv" role="1PaTwD">
+          <property role="3oM_SC" value="backslash" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZQw" role="1PaTwD">
+          <property role="3oM_SC" value="\\" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZQx" role="1PaTwD">
+          <property role="3oM_SC" value="tabendsecond" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZQy" role="1PaTwD">
+          <property role="3oM_SC" value="line" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZQr" role="1PaTwD" />
+      </node>
+    </node>
   </node>
   <node concept="BHt8D" id="22YFFfX9fm2">
     <property role="TrG5h" value="count_roots" />
     <property role="3sgS5p" value="22YFFfWZiZw/read" />
-    <property role="3sgS5q" value="Counts the roots of a model." />
+    <property role="3sgS5q" value="C" />
     <node concept="BGKaV" id="22YFFfX9fm3" role="3sgS5o">
       <property role="TrG5h" value="model" />
       <property role="3sgS5s" value="The name of the model." />
@@ -422,11 +474,33 @@
         </node>
       </node>
     </node>
+    <node concept="1Pa9Pv" id="4VF3Ts5DZeZ" role="1bsCsw">
+      <node concept="1PaTwC" id="4VF3Ts5DZgb" role="1PaQFQ">
+        <node concept="3oM_SD" id="4VF3Ts5DZgc" role="1PaTwD">
+          <property role="3oM_SC" value="Counts" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZgd" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZgf" role="1PaTwD">
+          <property role="3oM_SC" value="roots" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZgg" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZgh" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZgi" role="1PaTwD">
+          <property role="3oM_SC" value="model." />
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="BHt8D" id="22YFFfX9gdc">
     <property role="TrG5h" value="rename_node" />
     <property role="3sgS5p" value="22YFFfWZiZx/command" />
-    <property role="3sgS5q" value="Sets the name of a node." />
+    <property role="3sgS5q" value="S" />
     <node concept="BGKaV" id="22YFFfX9gdd" role="3sgS5o">
       <property role="TrG5h" value="node" />
       <property role="3sgS5s" value="The serialized reference of the node." />
@@ -561,6 +635,28 @@
       <property role="TrG5h" value="suffix" />
       <property role="3sgS5s" value="Text to add to the result." />
       <property role="3sgS5t" value="true" />
+    </node>
+    <node concept="1Pa9Pv" id="4VF3Ts5DZFZ" role="1bsCsw">
+      <node concept="1PaTwC" id="4VF3Ts5DZHD" role="1PaQFQ">
+        <node concept="3oM_SD" id="4VF3Ts5DZHE" role="1PaTwD">
+          <property role="3oM_SC" value="Sets" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZHF" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZHH" role="1PaTwD">
+          <property role="3oM_SC" value="name" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZHI" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZHJ" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DZHK" role="1PaTwD">
+          <property role="3oM_SC" value="node." />
+        </node>
+      </node>
     </node>
   </node>
 </model>

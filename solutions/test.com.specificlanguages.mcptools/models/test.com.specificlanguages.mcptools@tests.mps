@@ -207,7 +207,8 @@
       </concept>
       <concept id="6056967529362586057" name="com.specificlanguages.mcptools.structure.McpTool" flags="ng" index="BHt8D">
         <property id="2359515342855548906" name="requiredAccess" index="3sgS5p" />
-        <property id="2359515342855548905" name="description" index="3sgS5q" />
+        <property id="2359515342855548905" name="description_str" index="3sgS5q" />
+        <child id="5686656095793809591" name="description" index="1bsCsw" />
         <child id="2359515342855548907" name="parameter" index="3sgS5o" />
         <child id="2359515342855548908" name="body" index="3sgS5v" />
       </concept>
@@ -283,6 +284,9 @@
     <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
       <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
         <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
       </concept>
       <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
         <child id="2535923850359271783" name="elements" index="1PaTwD" />
@@ -1810,6 +1814,13 @@
             </node>
           </node>
         </node>
+        <node concept="1Pa9Pv" id="4VF3Ts5E2k3" role="1bsCsw">
+          <node concept="1PaTwC" id="4VF3Ts5E2k4" role="1PaQFQ">
+            <node concept="3oM_SD" id="4VF3Ts5E2k5" role="1PaTwD">
+              <property role="3oM_SC" value="d" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
     <node concept="1qefOq" id="22YFFfXaY54" role="1SKRRt">
@@ -1835,6 +1846,13 @@
             </node>
           </node>
         </node>
+        <node concept="1Pa9Pv" id="4VF3Ts5E2k7" role="1bsCsw">
+          <node concept="1PaTwC" id="4VF3Ts5E2k8" role="1PaQFQ">
+            <node concept="3oM_SD" id="4VF3Ts5E2k9" role="1PaTwD">
+              <property role="3oM_SC" value="d" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
     <node concept="1qefOq" id="22YFFfXaY5j" role="1SKRRt">
@@ -1857,6 +1875,13 @@
             </node>
             <node concept="1DMPye" id="22YFFfXaY5n" role="1DMPz9">
               <property role="1DMPyf" value="Warning: The tool has no description. MCP clients read the description to decide when to call the tool." />
+            </node>
+          </node>
+        </node>
+        <node concept="1Pa9Pv" id="4VF3Ts5E2ka" role="1bsCsw">
+          <node concept="1PaTwC" id="4VF3Ts5E2kb" role="1PaQFQ">
+            <node concept="3oM_SD" id="4VF3Ts5E2kc" role="1PaTwD">
+              <property role="3oM_SC" value="" />
             </node>
           </node>
         </node>
@@ -1887,6 +1912,13 @@
               <node concept="Xl_RD" id="22YFFfXaY5A" role="3cqZAk">
                 <property role="Xl_RC" value="" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Pa9Pv" id="4VF3Ts5E2kd" role="1bsCsw">
+          <node concept="1PaTwC" id="4VF3Ts5E2ke" role="1PaQFQ">
+            <node concept="3oM_SD" id="4VF3Ts5E2ki" role="1PaTwD">
+              <property role="3oM_SC" value="d" />
             </node>
           </node>
         </node>
@@ -1931,6 +1963,13 @@
               <node concept="Xl_RD" id="22YFFfXaY5V" role="3cqZAk">
                 <property role="Xl_RC" value="" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Pa9Pv" id="4VF3Ts5E2kj" role="1bsCsw">
+          <node concept="1PaTwC" id="4VF3Ts5E2kk" role="1PaQFQ">
+            <node concept="3oM_SD" id="4VF3Ts5E2kl" role="1PaTwD">
+              <property role="3oM_SC" value="d" />
             </node>
           </node>
         </node>
@@ -2011,6 +2050,19 @@
                   </node>
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1Pa9Pv" id="4VF3Ts5E2km" role="1bsCsw">
+          <node concept="1PaTwC" id="4VF3Ts5E2kA" role="1PaQFQ">
+            <node concept="3oM_SD" id="4VF3Ts5E2kE" role="1PaTwD">
+              <property role="3oM_SC" value="A" />
+            </node>
+            <node concept="3oM_SD" id="4VF3Ts5E2kF" role="1PaTwD">
+              <property role="3oM_SC" value="valid" />
+            </node>
+            <node concept="3oM_SD" id="4VF3Ts5E2kH" role="1PaTwD">
+              <property role="3oM_SC" value="tool." />
             </node>
           </node>
         </node>

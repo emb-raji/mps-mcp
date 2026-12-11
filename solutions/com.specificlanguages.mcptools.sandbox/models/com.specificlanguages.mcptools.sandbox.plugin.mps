@@ -104,7 +104,8 @@
       </concept>
       <concept id="6056967529362586057" name="com.specificlanguages.mcptools.structure.McpTool" flags="ng" index="BHt8D">
         <property id="2359515342855548906" name="requiredAccess" index="3sgS5p" />
-        <property id="2359515342855548905" name="description" index="3sgS5q" />
+        <property id="2359515342855548905" name="description_str" index="3sgS5q" />
+        <child id="5686656095793809591" name="description" index="1bsCsw" />
         <child id="2359515342855548907" name="parameter" index="3sgS5o" />
         <child id="2359515342855548908" name="body" index="3sgS5v" />
       </concept>
@@ -128,14 +129,26 @@
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359206929" name="jetbrains.mps.lang.text.structure.Text" flags="nn" index="1Pa9Pv">
+        <child id="2535923850359210936" name="lines" index="1PaQFQ" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
+      </concept>
+    </language>
   </registry>
   <node concept="3sgS53" id="22YFFfX3XCD">
     <property role="3sgS52" value="sandbox" />
+    <property role="TrG5h" value="Arche" />
   </node>
   <node concept="BHt8D" id="22YFFfX3XCE">
     <property role="TrG5h" value="echo" />
     <property role="3sgS5p" value="22YFFfWZiZy/none" />
-    <property role="3sgS5q" value="Returns the given text, repeated as many times as asked.&#10;This tool does not read the model." />
+    <property role="3sgS5q" value="R" />
     <node concept="BGKaV" id="22YFFfX3XCF" role="3sgS5o">
       <property role="TrG5h" value="text" />
       <property role="3sgS5s" value="The text to return." />
@@ -200,11 +213,66 @@
         </node>
       </node>
     </node>
+    <node concept="1Pa9Pv" id="4VF3Ts5DWZS" role="1bsCsw">
+      <node concept="1PaTwC" id="4VF3Ts5DX0l" role="1PaQFQ">
+        <node concept="3oM_SD" id="4VF3Ts5DX0m" role="1PaTwD">
+          <property role="3oM_SC" value="Returns" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0n" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0p" role="1PaTwD">
+          <property role="3oM_SC" value="given" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0q" role="1PaTwD">
+          <property role="3oM_SC" value="text," />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0r" role="1PaTwD">
+          <property role="3oM_SC" value="repeated" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0s" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0t" role="1PaTwD">
+          <property role="3oM_SC" value="many" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0u" role="1PaTwD">
+          <property role="3oM_SC" value="times" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0v" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0w" role="1PaTwD">
+          <property role="3oM_SC" value="asked." />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0x" role="1PaTwD">
+          <property role="3oM_SC" value="This" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0y" role="1PaTwD">
+          <property role="3oM_SC" value="tool" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0z" role="1PaTwD">
+          <property role="3oM_SC" value="does" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0$" role="1PaTwD">
+          <property role="3oM_SC" value="not" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0_" role="1PaTwD">
+          <property role="3oM_SC" value="read" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0A" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DX0B" role="1PaTwD">
+          <property role="3oM_SC" value="model." />
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="BHt8D" id="22YFFfX3XDR">
     <property role="TrG5h" value="list_models" />
     <property role="3sgS5p" value="22YFFfWZiZw/read" />
-    <property role="3sgS5q" value="Lists the models of the project modules, one model name per line." />
+    <property role="3sgS5q" value="L" />
     <node concept="BGKaV" id="22YFFfX3XDS" role="3sgS5o">
       <property role="TrG5h" value="module" />
       <property role="3sgS5t" value="true" />
@@ -321,6 +389,46 @@
               <ref role="37wK5l" to="wyt6:~StringBuilder.toString()" resolve="toString" />
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1Pa9Pv" id="4VF3Ts5DY8K" role="1bsCsw">
+      <node concept="1PaTwC" id="4VF3Ts5DYcb" role="1PaQFQ">
+        <node concept="3oM_SD" id="4VF3Ts5DYcc" role="1PaTwD">
+          <property role="3oM_SC" value="Lists" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYcd" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYcf" role="1PaTwD">
+          <property role="3oM_SC" value="models" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYcg" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYch" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYci" role="1PaTwD">
+          <property role="3oM_SC" value="project" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYcj" role="1PaTwD">
+          <property role="3oM_SC" value="modules," />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYck" role="1PaTwD">
+          <property role="3oM_SC" value="one" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYcl" role="1PaTwD">
+          <property role="3oM_SC" value="model" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYcm" role="1PaTwD">
+          <property role="3oM_SC" value="name" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYcn" role="1PaTwD">
+          <property role="3oM_SC" value="per" />
+        </node>
+        <node concept="3oM_SD" id="4VF3Ts5DYco" role="1PaTwD">
+          <property role="3oM_SC" value="line." />
         </node>
       </node>
     </node>

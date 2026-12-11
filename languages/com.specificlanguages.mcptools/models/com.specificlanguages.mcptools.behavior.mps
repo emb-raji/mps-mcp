@@ -12,6 +12,7 @@
     <import index="tpee" ref="r:00000000-0000-4000-0000-011c895902ca(jetbrains.mps.baseLanguage.structure)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
+    <import index="zqge" ref="r:59e90602-6655-4552-86eb-441a42a9a0e4(jetbrains.mps.lang.text.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -146,6 +147,9 @@
       <concept id="4705942098322467729" name="jetbrains.mps.lang.smodel.structure.EnumMemberReference" flags="ng" index="21nZrQ">
         <reference id="4705942098322467736" name="decl" index="21nZrZ" />
       </concept>
+      <concept id="1139184414036" name="jetbrains.mps.lang.smodel.structure.LinkList_AddNewChildOperation" flags="nn" index="WFELt">
+        <reference id="1139877738879" name="concept" index="1A0vxQ" />
+      </concept>
       <concept id="2644386474300074836" name="jetbrains.mps.lang.smodel.structure.ConceptIdRefExpression" flags="nn" index="35c_gC">
         <reference id="2644386474300074837" name="conceptDeclaration" index="35c_gD" />
       </concept>
@@ -155,6 +159,12 @@
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2" />
       <concept id="1138056022639" name="jetbrains.mps.lang.smodel.structure.SPropertyAccess" flags="nn" index="3TrcHB">
         <reference id="1138056395725" name="property" index="3TsBF5" />
+      </concept>
+      <concept id="1138056143562" name="jetbrains.mps.lang.smodel.structure.SLinkAccess" flags="nn" index="3TrEf2">
+        <reference id="1138056516764" name="link" index="3Tt5mk" />
+      </concept>
+      <concept id="1138056282393" name="jetbrains.mps.lang.smodel.structure.SLinkListAccess" flags="nn" index="3Tsc0h">
+        <reference id="1138056546658" name="link" index="3TtcxE" />
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -734,6 +744,31 @@
           </node>
           <node concept="3oM_SD" id="5Wu2yrSfu8o" role="1PaTwD">
             <property role="3oM_SC" value="parameter." />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="13h7C7" id="4VF3Ts5B9WX">
+    <ref role="13h7C2" to="ljc3:5geEY1NIRB9" resolve="McpTool" />
+    <node concept="13hLZK" id="4VF3Ts5B9WY" role="13h7CW">
+      <node concept="3clFbS" id="4VF3Ts5B9WZ" role="2VODD2">
+        <node concept="3clFbF" id="4VF3Ts5BaDp" role="3cqZAp">
+          <node concept="2OqwBi" id="4VF3Ts5ILtZ" role="3clFbG">
+            <node concept="2OqwBi" id="4VF3Ts5IHyj" role="2Oq$k0">
+              <node concept="2OqwBi" id="4VF3Ts5BaNG" role="2Oq$k0">
+                <node concept="13iPFW" id="4VF3Ts5BaDo" role="2Oq$k0" />
+                <node concept="3TrEf2" id="4VF3Ts5BaWT" role="2OqNvi">
+                  <ref role="3Tt5mk" to="ljc3:4VF3Ts5AoyR" resolve="description" />
+                </node>
+              </node>
+              <node concept="3Tsc0h" id="4VF3Ts5IHKN" role="2OqNvi">
+                <ref role="3TtcxE" to="zqge:2cLqkTm6weS" resolve="lines" />
+              </node>
+            </node>
+            <node concept="WFELt" id="4VF3Ts5IN1j" role="2OqNvi">
+              <ref role="1A0vxQ" to="zqge:2cLqkTm6J5A" resolve="Line" />
+            </node>
           </node>
         </node>
       </node>

@@ -19,6 +19,7 @@
     <import index="53z7" ref="r:5278510f-67c5-4557-804e-5ed93436dce2(com.specificlanguages.mcptools.runtime)" />
     <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" />
     <import index="z1c4" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.project(MPS.Core/)" />
+    <import index="zqge" ref="r:59e90602-6655-4552-86eb-441a42a9a0e4(jetbrains.mps.lang.text.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -487,12 +488,22 @@
         <node concept="3cpWsn" id="22YFFfXzbbQ" role="3cpWs9">
           <property role="TrG5h" value="description" />
           <node concept="17QB3L" id="5Wu2yrSkkb7" role="1tU5fm" />
-          <node concept="2OqwBi" id="22YFFfXzbpr" role="33vP2m">
-            <node concept="1YBJjd" id="22YFFfXzbpp" role="2Oq$k0">
-              <ref role="1YBMHb" node="22YFFfX5EVp" resolve="mcpTool" />
+          <node concept="2OqwBi" id="4VF3Ts5BPE_" role="33vP2m">
+            <node concept="2OqwBi" id="4VF3Ts5BN38" role="2Oq$k0">
+              <node concept="2OqwBi" id="22YFFfXzbpr" role="2Oq$k0">
+                <node concept="1YBJjd" id="22YFFfXzbpp" role="2Oq$k0">
+                  <ref role="1YBMHb" node="22YFFfX5EVp" resolve="mcpTool" />
+                </node>
+                <node concept="3TrEf2" id="4VF3Ts5BMPF" role="2OqNvi">
+                  <ref role="3Tt5mk" to="ljc3:4VF3Ts5AoyR" resolve="description" />
+                </node>
+              </node>
+              <node concept="3Tsc0h" id="4VF3Ts5BNxg" role="2OqNvi">
+                <ref role="3TtcxE" to="zqge:2cLqkTm6weS" resolve="lines" />
+              </node>
             </node>
-            <node concept="3TrcHB" id="22YFFfXzbpq" role="2OqNvi">
-              <ref role="3TsBF5" to="ljc3:22YFFfWZiZD" resolve="description" />
+            <node concept="liA8E" id="4VF3Ts5BScG" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~Object.toString()" resolve="toString" />
             </node>
           </node>
         </node>
