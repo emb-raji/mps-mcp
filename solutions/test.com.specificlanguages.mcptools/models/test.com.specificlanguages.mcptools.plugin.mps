@@ -148,7 +148,7 @@
   </registry>
   <node concept="3sgS53" id="22YFFfX9fju">
     <property role="3sgS52" value="test" />
-    <property role="TrG5h" value="Arche" />
+    <property role="TrG5h" value="test" />
   </node>
   <node concept="BHt8D" id="22YFFfX9fjv">
     <property role="TrG5h" value="echo" />
