@@ -65,6 +65,11 @@
     <node concept="PrWs8" id="5geEY1NJq_n" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>
+    <node concept="1TJgyi" id="22YFFfWZiZD" role="1TKVEl">
+      <property role="TrG5h" value="description_str" />
+      <property role="IQ2nx" value="2359515342855548905" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
     <node concept="1TJgyi" id="22YFFfWZiZE" role="1TKVEl">
       <property role="TrG5h" value="requiredAccess" />
       <property role="IQ2nx" value="2359515342855548906" />
