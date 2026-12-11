@@ -101,6 +101,7 @@
       <concept id="6592112598314498932" name="jetbrains.mps.build.mps.structure.BuildMps_IdeaPlugin" flags="ng" index="m$_wf">
         <property id="6592112598314498927" name="id" index="m$_wk" />
         <property id="4972001163784560067" name="pluginXmlProvided" index="1NdglO" />
+        <child id="6592112598314498931" name="version" index="m$_w8" />
         <child id="6592112598314499021" name="name" index="m$_yQ" />
         <child id="6592112598314855574" name="containerName" index="m_cZH" />
       </concept>
@@ -158,6 +159,11 @@
       <node concept="3_J27D" id="3bDGf7ZtKEQ" role="m_cZH">
         <node concept="3Mxwew" id="3bDGf7ZtKER" role="3MwsjC">
           <property role="3MwjfP" value="mcpserver" />
+        </node>
+      </node>
+      <node concept="3_J27D" id="1laxXvWGIxC" role="m$_w8">
+        <node concept="3Mxwew" id="1laxXvWGIxF" role="3MwsjC">
+          <property role="3MwjfP" value="0" />
         </node>
       </node>
     </node>

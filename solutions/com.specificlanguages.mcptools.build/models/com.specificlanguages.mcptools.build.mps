@@ -229,7 +229,7 @@
       </node>
     </node>
     <node concept="m$_wf" id="3bDGf7ZtKEs" role="3989C9">
-      <property role="m$_wk" value="com.specificlanguages.mps-mcp" />
+      <property role="m$_wk" value="com.specificlanguages.mps_mcp" />
       <node concept="3_J27D" id="3bDGf7ZtKEt" role="m$_yQ">
         <node concept="3Mxwew" id="3bDGf7ZtKEu" role="3MwsjC">
           <property role="3MwjfP" value="MCP Tools" />
@@ -395,6 +395,11 @@
               <ref role="3bR37D" node="3bDGf7ZtKEd" resolve="com.specificlanguages.mcptools.runtime" />
             </node>
           </node>
+          <node concept="1SiIV0" id="4VF3Ts5FMIK" role="3bR37C">
+            <node concept="3bR9La" id="4VF3Ts5FMIL" role="1SiIV1">
+              <ref role="3bR37D" to="ffeo:3HV74$ebibC" resolve="jetbrains.mps.lang.text" />
+            </node>
+          </node>
         </node>
         <node concept="1SiIV0" id="3bDGf7ZtKH_" role="3bR37C">
           <node concept="3bR9La" id="3bDGf7ZtKHA" role="1SiIV1">
@@ -403,6 +408,11 @@
         </node>
         <node concept="1E0d5M" id="3bDGf7ZtKHF" role="1E1XAP">
           <ref role="1E0d5P" node="3bDGf7ZtKEd" resolve="com.specificlanguages.mcptools.runtime" />
+        </node>
+        <node concept="1SiIV0" id="4VF3Ts5FMIE" role="3bR37C">
+          <node concept="3bR9La" id="4VF3Ts5FMIF" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:3HV74$ebibC" resolve="jetbrains.mps.lang.text" />
+          </node>
         </node>
       </node>
       <node concept="1E1JtA" id="3bDGf7ZtKEd" role="2G$12L">
@@ -585,7 +595,7 @@
     </node>
     <node concept="1l3spV" id="3bDGf7ZtKEH" role="1l3spN">
       <node concept="m$_wl" id="3bDGf7ZtKEI" role="39821P">
-        <ref role="m_rDy" node="3bDGf7ZtKEs" resolve="com.specificlanguages.mcptools" />
+        <ref role="m_rDy" node="3bDGf7ZtKEs" resolve="com.specificlanguages.mps_mcp" />
         <node concept="pUk6w" id="5Juo8nhIhlJ" role="pUk7w" />
         <node concept="398223" id="5Juo8nhIhlK" role="39821P">
           <node concept="3_J27D" id="5Juo8nhIhlL" role="Nbhlr">
