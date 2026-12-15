@@ -217,7 +217,7 @@
       </concept>
       <concept id="2359515342855548914" name="com.specificlanguages.mcptools.structure.ConceptFunctionParameter_project" flags="ng" index="3sgS51" />
       <concept id="2359515342855548912" name="com.specificlanguages.mcptools.structure.McpToolGroup" flags="ng" index="3sgS53">
-        <property id="2359515342855548913" name="prefix" index="3sgS52" />
+        <property id="2359515342855548913" name="prefix_unused" index="3sgS52" />
       </concept>
     </language>
     <language id="c0080a47-7e37-4558-bee9-9ae18e690549" name="jetbrains.mps.lang.extension">

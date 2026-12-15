@@ -177,7 +177,7 @@
     <property role="34LRSv" value="mcp tool group" />
     <property role="R4oN_" value="Declares the name prefix for the MCP tools of this model" />
     <node concept="1TJgyi" id="22YFFfWZiZL" role="1TKVEl">
-      <property role="TrG5h" value="prefix" />
+      <property role="TrG5h" value="prefix_unused" />
       <property role="IQ2nx" value="2359515342855548913" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>

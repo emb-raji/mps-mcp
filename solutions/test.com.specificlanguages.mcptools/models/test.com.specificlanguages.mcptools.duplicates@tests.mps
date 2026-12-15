@@ -59,7 +59,7 @@
         <child id="2359515342855548908" name="body" index="3sgS5v" />
       </concept>
       <concept id="2359515342855548912" name="com.specificlanguages.mcptools.structure.McpToolGroup" flags="ng" index="3sgS53">
-        <property id="2359515342855548913" name="prefix" index="3sgS52" />
+        <property id="2359515342855548913" name="prefix_unused" index="3sgS52" />
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -88,7 +88,7 @@
     <node concept="1qefOq" id="22YFFfX$OUQ" role="1SKRRt">
       <node concept="3sgS53" id="22YFFfX$OUR" role="1qenE9">
         <property role="3sgS52" value="one" />
-        <property role="TrG5h" value="One" />
+        <property role="TrG5h" value="one" />
         <node concept="7CXmI" id="22YFFfX$OUS" role="lGtFl">
           <node concept="1TM$A" id="22YFFfX$OUT" role="7EUXB">
             <node concept="2PYRI3" id="22YFFfX$OUU" role="3lydEf">
@@ -104,7 +104,7 @@
     <node concept="1qefOq" id="22YFFfX$OUW" role="1SKRRt">
       <node concept="3sgS53" id="22YFFfX$OUX" role="1qenE9">
         <property role="3sgS52" value="two" />
-        <property role="TrG5h" value="Two" />
+        <property role="TrG5h" value="two" />
         <node concept="7CXmI" id="22YFFfX$OUY" role="lGtFl">
           <node concept="1TM$A" id="22YFFfX$OUZ" role="7EUXB">
             <node concept="2PYRI3" id="22YFFfX$OV0" role="3lydEf">
