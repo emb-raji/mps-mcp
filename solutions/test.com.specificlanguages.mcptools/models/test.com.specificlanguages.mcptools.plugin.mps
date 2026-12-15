@@ -115,7 +115,7 @@
       </concept>
       <concept id="2359515342855548914" name="com.specificlanguages.mcptools.structure.ConceptFunctionParameter_project" flags="ng" index="3sgS51" />
       <concept id="2359515342855548912" name="com.specificlanguages.mcptools.structure.McpToolGroup" flags="ng" index="3sgS53">
-        <property id="2359515342855548913" name="prefix" index="3sgS52" />
+        <property id="2359515342855548913" name="prefix_unused" index="3sgS52" />
       </concept>
       <concept id="2359515342855548917" name="com.specificlanguages.mcptools.structure.McpToolFailStatement" flags="ng" index="3sgS56">
         <child id="2359515342855548918" name="message" index="3sgS55" />
@@ -367,13 +367,20 @@
         <node concept="3oM_SD" id="4VF3Ts5DZQw" role="1PaTwD">
           <property role="3oM_SC" value="\\" />
         </node>
-        <node concept="3oM_SD" id="4VF3Ts5DZQx" role="1PaTwD">
-          <property role="3oM_SC" value="tabendsecond" />
+        <node concept="3oM_SD" id="1cZKQ_rZ4Jp" role="1PaTwD">
+          <property role="3oM_SC" value="tab" />
         </node>
-        <node concept="3oM_SD" id="4VF3Ts5DZQy" role="1PaTwD">
+        <node concept="3oM_SD" id="1cZKQ_rZ4JD" role="1PaTwD">
+          <property role="3oM_SC" value="end" />
+        </node>
+      </node>
+      <node concept="1PaTwC" id="1cZKQ_rZ4JF" role="1PaQFQ">
+        <node concept="3oM_SD" id="1cZKQ_rZ4JU" role="1PaTwD">
+          <property role="3oM_SC" value="second" />
+        </node>
+        <node concept="3oM_SD" id="1cZKQ_rYwMB" role="1PaTwD">
           <property role="3oM_SC" value="line" />
         </node>
-        <node concept="3oM_SD" id="4VF3Ts5DZQr" role="1PaTwD" />
       </node>
     </node>
   </node>

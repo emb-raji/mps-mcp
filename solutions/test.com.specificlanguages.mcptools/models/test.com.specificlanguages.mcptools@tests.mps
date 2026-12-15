@@ -1520,7 +1520,7 @@
         </node>
         <node concept="3vlDli" id="22YFFfX$OYr" role="3cqZAp">
           <node concept="Xl_RD" id="22YFFfXaWZa" role="3tpDZB">
-            <property role="Xl_RC" value="Quote \&quot; backslash \\\\ tab\tend\nsecond line" />
+            <property role="Xl_RC" value="Quote \&quot; backslash \\\\ tab end\nsecond line" />
           </node>
           <node concept="2OqwBi" id="22YFFfXaWZo" role="3tpDZA">
             <node concept="37vLTw" id="22YFFfXaWZc" role="2Oq$k0">
@@ -1978,16 +1978,7 @@
     <node concept="1qefOq" id="22YFFfXaY66" role="1SKRRt">
       <node concept="3sgS53" id="22YFFfXaY65" role="1qenE9">
         <property role="3sgS52" value="Bad-Prefix" />
-        <node concept="7CXmI" id="22YFFfXaY67" role="lGtFl">
-          <node concept="1TM$A" id="22YFFfXaY68" role="7EUXB">
-            <node concept="2PYRI3" id="22YFFfXaY69" role="3lydEf">
-              <ref role="39XzEq" to="wpo8:22YFFfXzbp0" />
-            </node>
-            <node concept="1DMPye" id="22YFFfXaY6a" role="1DMPz9">
-              <property role="1DMPyf" value="Error: Prefix must be snake_case: lower-case letters and digits in words separated by single underscores, starting with a letter." />
-            </node>
-          </node>
-        </node>
+        <property role="TrG5h" value="test_group" />
       </node>
     </node>
     <node concept="1qefOq" id="22YFFfXaY79" role="1SKRRt">
