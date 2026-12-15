@@ -1745,7 +1745,7 @@
         </node>
         <node concept="3vlDli" id="22YFFfX$OYN" role="3cqZAp">
           <node concept="Xl_RD" id="22YFFfXaXRR" role="3tpDZB">
-            <property role="Xl_RC" value="test_echo" />
+            <property role="Xl_RC" value="echo" />
           </node>
           <node concept="2YIFZM" id="22YFFfXaXSe" role="3tpDZA">
             <ref role="1Pybhc" to="53z7:5Wu2yrSj8QV" resolve="ToolSchemas" />
