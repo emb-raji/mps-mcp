@@ -54,13 +54,10 @@
       <concept id="6056967529362729305" name="com.specificlanguages.mcptools.structure.QueryFunction_McpTool_Execute" flags="ig" index="BGKaT" />
       <concept id="6056967529362586057" name="com.specificlanguages.mcptools.structure.McpTool" flags="ng" index="BHt8D">
         <property id="2359515342855548906" name="requiredAccess" index="3sgS5p" />
-        <property id="2359515342855548905" name="description_str" index="3sgS5q" />
         <child id="5686656095793809591" name="description" index="1bsCsw" />
         <child id="2359515342855548908" name="body" index="3sgS5v" />
       </concept>
-      <concept id="2359515342855548912" name="com.specificlanguages.mcptools.structure.McpToolGroup" flags="ng" index="3sgS53">
-        <property id="2359515342855548913" name="prefix_unused" index="3sgS52" />
-      </concept>
+      <concept id="2359515342855548912" name="com.specificlanguages.mcptools.structure.McpToolGroup" flags="ng" index="3sgS53" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
@@ -85,99 +82,95 @@
   <node concept="1lH9Xt" id="22YFFfX$OTs">
     <property role="TrG5h" value="McpToolDuplicatesTest" />
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
-    <node concept="1qefOq" id="22YFFfX$OUQ" role="1SKRRt">
-      <node concept="3sgS53" id="22YFFfX$OUR" role="1qenE9">
-        <property role="3sgS52" value="one" />
+    <node concept="1qefOq" id="4$w4$VcY74E" role="1SKRRt">
+      <node concept="3sgS53" id="4$w4$VcY74G" role="1qenE9">
         <property role="TrG5h" value="one" />
-        <node concept="7CXmI" id="22YFFfX$OUS" role="lGtFl">
-          <node concept="1TM$A" id="22YFFfX$OUT" role="7EUXB">
-            <node concept="2PYRI3" id="22YFFfX$OUU" role="3lydEf">
+        <node concept="7CXmI" id="1YRx7E5VlnN" role="lGtFl">
+          <node concept="1TM$A" id="1YRx7E5VlnT" role="7EUXB">
+            <node concept="2PYRI3" id="1YRx7E5VlnU" role="3lydEf">
               <ref role="39XzEq" to="wpo8:22YFFfXzboQ" />
             </node>
-            <node concept="1DMPye" id="22YFFfX$OUV" role="1DMPz9">
+            <node concept="1DMPye" id="1YRx7E5VlnV" role="1DMPz9">
               <property role="1DMPyf" value="Error: This model has more than one 'mcp tool group' root. Keep exactly one." />
             </node>
           </node>
         </node>
       </node>
     </node>
-    <node concept="1qefOq" id="22YFFfX$OUW" role="1SKRRt">
-      <node concept="3sgS53" id="22YFFfX$OUX" role="1qenE9">
-        <property role="3sgS52" value="two" />
+    <node concept="1qefOq" id="1YRx7E5Vlo4" role="1SKRRt">
+      <node concept="3sgS53" id="1YRx7E5Vlo5" role="1qenE9">
         <property role="TrG5h" value="two" />
-        <node concept="7CXmI" id="22YFFfX$OUY" role="lGtFl">
-          <node concept="1TM$A" id="22YFFfX$OUZ" role="7EUXB">
-            <node concept="2PYRI3" id="22YFFfX$OV0" role="3lydEf">
+        <node concept="7CXmI" id="1YRx7E5Vlo6" role="lGtFl">
+          <node concept="1TM$A" id="1YRx7E5Vlo7" role="7EUXB">
+            <node concept="2PYRI3" id="1YRx7E5Vlo8" role="3lydEf">
               <ref role="39XzEq" to="wpo8:22YFFfXzboQ" />
             </node>
-            <node concept="1DMPye" id="22YFFfX$OV1" role="1DMPz9">
+            <node concept="1DMPye" id="1YRx7E5Vlo9" role="1DMPz9">
               <property role="1DMPyf" value="Error: This model has more than one 'mcp tool group' root. Keep exactly one." />
             </node>
           </node>
         </node>
       </node>
     </node>
-    <node concept="1qefOq" id="22YFFfX$OV2" role="1SKRRt">
-      <node concept="BHt8D" id="22YFFfX$OV3" role="1qenE9">
+    <node concept="1qefOq" id="1YRx7E5YO1c" role="1SKRRt">
+      <node concept="BHt8D" id="1YRx7E5YO1e" role="1qenE9">
         <property role="TrG5h" value="dup" />
         <property role="3sgS5p" value="22YFFfWZiZy/none" />
-        <property role="3sgS5q" value="d" />
-        <node concept="BGKaT" id="22YFFfX$OV4" role="3sgS5v">
-          <node concept="3clFbS" id="22YFFfX$OV5" role="2VODD2">
-            <node concept="3cpWs6" id="22YFFfX$OV6" role="3cqZAp">
-              <node concept="Xl_RD" id="22YFFfX$OV7" role="3cqZAk">
+        <node concept="BGKaT" id="1YRx7E5YO1f" role="3sgS5v">
+          <node concept="3clFbS" id="1YRx7E5YO1g" role="2VODD2">
+            <node concept="3cpWs6" id="1YRx7E5YO8q" role="3cqZAp">
+              <node concept="Xl_RD" id="1YRx7E5YO8Y" role="3cqZAk">
                 <property role="Xl_RC" value="" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="7CXmI" id="22YFFfX$OV8" role="lGtFl">
-          <node concept="1TM$A" id="22YFFfX$OV9" role="7EUXB">
-            <node concept="2PYRI3" id="22YFFfX$OVa" role="3lydEf">
-              <ref role="39XzEq" to="wpo8:22YFFfXzbpB" />
-            </node>
-            <node concept="1DMPye" id="22YFFfX$OVb" role="1DMPz9">
-              <property role="1DMPyf" value="Error: Another tool in this model is also named 'dup'." />
+        <node concept="1Pa9Pv" id="1YRx7E5YO1h" role="1bsCsw">
+          <node concept="1PaTwC" id="1YRx7E5YO7I" role="1PaQFQ">
+            <node concept="3oM_SD" id="1YRx7E5YO7J" role="1PaTwD">
+              <property role="3oM_SC" value="d" />
             </node>
           </node>
         </node>
-        <node concept="1Pa9Pv" id="4VF3Ts5DZQz" role="1bsCsw">
-          <node concept="1PaTwC" id="4VF3Ts5DZQ$" role="1PaQFQ">
-            <node concept="3oM_SD" id="4VF3Ts5DZQ_" role="1PaTwD">
-              <property role="3oM_SC" value="d" />
+        <node concept="7CXmI" id="1YRx7E5YO7z" role="lGtFl">
+          <node concept="1TM$A" id="1YRx7E5YO7B" role="7EUXB">
+            <node concept="2PYRI3" id="1YRx7E5YO7C" role="3lydEf">
+              <ref role="39XzEq" to="wpo8:22YFFfXzbpB" />
+            </node>
+            <node concept="1DMPye" id="1YRx7E5YO7D" role="1DMPz9">
+              <property role="1DMPyf" value="Error: Another tool in this model is also named 'dup'." />
             </node>
           </node>
         </node>
       </node>
     </node>
-    <node concept="1qefOq" id="22YFFfX$OVc" role="1SKRRt">
-      <node concept="BHt8D" id="22YFFfX$OVd" role="1qenE9">
+    <node concept="1qefOq" id="1YRx7E5YO9C" role="1SKRRt">
+      <node concept="BHt8D" id="1YRx7E5YO9D" role="1qenE9">
         <property role="TrG5h" value="dup" />
         <property role="3sgS5p" value="22YFFfWZiZy/none" />
-        <property role="3sgS5q" value="d" />
-        <node concept="BGKaT" id="22YFFfX$OVe" role="3sgS5v">
-          <node concept="3clFbS" id="22YFFfX$OVf" role="2VODD2">
-            <node concept="3cpWs6" id="22YFFfX$OVg" role="3cqZAp">
-              <node concept="Xl_RD" id="22YFFfX$OVh" role="3cqZAk">
+        <node concept="BGKaT" id="1YRx7E5YO9E" role="3sgS5v">
+          <node concept="3clFbS" id="1YRx7E5YO9F" role="2VODD2">
+            <node concept="3cpWs6" id="1YRx7E5YO9G" role="3cqZAp">
+              <node concept="Xl_RD" id="1YRx7E5YO9H" role="3cqZAk">
                 <property role="Xl_RC" value="" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="7CXmI" id="22YFFfX$OVi" role="lGtFl">
-          <node concept="1TM$A" id="22YFFfX$OVj" role="7EUXB">
-            <node concept="2PYRI3" id="22YFFfX$OVk" role="3lydEf">
-              <ref role="39XzEq" to="wpo8:22YFFfXzbpB" />
-            </node>
-            <node concept="1DMPye" id="22YFFfX$OVl" role="1DMPz9">
-              <property role="1DMPyf" value="Error: Another tool in this model is also named 'dup'." />
+        <node concept="1Pa9Pv" id="1YRx7E5YO9I" role="1bsCsw">
+          <node concept="1PaTwC" id="1YRx7E5YO9J" role="1PaQFQ">
+            <node concept="3oM_SD" id="1YRx7E5YO9K" role="1PaTwD">
+              <property role="3oM_SC" value="d" />
             </node>
           </node>
         </node>
-        <node concept="1Pa9Pv" id="4VF3Ts5DZQA" role="1bsCsw">
-          <node concept="1PaTwC" id="4VF3Ts5DZQB" role="1PaQFQ">
-            <node concept="3oM_SD" id="4VF3Ts5DZQC" role="1PaTwD">
-              <property role="3oM_SC" value="d" />
+        <node concept="7CXmI" id="1YRx7E5YO9L" role="lGtFl">
+          <node concept="1TM$A" id="1YRx7E5YO9M" role="7EUXB">
+            <node concept="2PYRI3" id="1YRx7E5YO9N" role="3lydEf">
+              <ref role="39XzEq" to="wpo8:22YFFfXzbpB" />
+            </node>
+            <node concept="1DMPye" id="1YRx7E5YO9O" role="1DMPz9">
+              <property role="1DMPyf" value="Error: Another tool in this model is also named 'dup'." />
             </node>
           </node>
         </node>

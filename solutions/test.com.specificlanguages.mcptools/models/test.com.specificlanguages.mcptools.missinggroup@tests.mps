@@ -54,7 +54,6 @@
       <concept id="6056967529362729305" name="com.specificlanguages.mcptools.structure.QueryFunction_McpTool_Execute" flags="ig" index="BGKaT" />
       <concept id="6056967529362586057" name="com.specificlanguages.mcptools.structure.McpTool" flags="ng" index="BHt8D">
         <property id="2359515342855548906" name="requiredAccess" index="3sgS5p" />
-        <property id="2359515342855548905" name="description_str" index="3sgS5q" />
         <child id="5686656095793809591" name="description" index="1bsCsw" />
         <child id="2359515342855548908" name="body" index="3sgS5v" />
       </concept>
@@ -82,34 +81,33 @@
   <node concept="1lH9Xt" id="22YFFfX$OVm">
     <property role="TrG5h" value="McpToolMissingGroupTest" />
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
-    <node concept="1qefOq" id="22YFFfX$OWK" role="1SKRRt">
-      <node concept="BHt8D" id="22YFFfX$OWL" role="1qenE9">
+    <node concept="1qefOq" id="1YRx7E5ZkqS" role="1SKRRt">
+      <node concept="BHt8D" id="1YRx7E5ZkqU" role="1qenE9">
         <property role="TrG5h" value="lonely" />
         <property role="3sgS5p" value="22YFFfWZiZy/none" />
-        <property role="3sgS5q" value="d" />
-        <node concept="BGKaT" id="22YFFfX$OWM" role="3sgS5v">
-          <node concept="3clFbS" id="22YFFfX$OWN" role="2VODD2">
-            <node concept="3cpWs6" id="22YFFfX$OWO" role="3cqZAp">
-              <node concept="Xl_RD" id="22YFFfX$OWP" role="3cqZAk">
+        <node concept="BGKaT" id="1YRx7E5ZkqV" role="3sgS5v">
+          <node concept="3clFbS" id="1YRx7E5ZkqW" role="2VODD2">
+            <node concept="3cpWs6" id="1YRx7E5Zksi" role="3cqZAp">
+              <node concept="Xl_RD" id="1YRx7E5Zkz4" role="3cqZAk">
                 <property role="Xl_RC" value="" />
               </node>
             </node>
           </node>
         </node>
-        <node concept="7CXmI" id="22YFFfX$OWQ" role="lGtFl">
-          <node concept="1TM$A" id="22YFFfX$OWR" role="7EUXB">
-            <node concept="2PYRI3" id="22YFFfX$OWS" role="3lydEf">
-              <ref role="39XzEq" to="wpo8:22YFFfXzbpt" />
-            </node>
-            <node concept="1DMPye" id="22YFFfX$OWT" role="1DMPz9">
-              <property role="1DMPyf" value="Error: This model has no 'mcp tool group' root. Add one to set the prefix of the tool names." />
+        <node concept="1Pa9Pv" id="1YRx7E5ZkqX" role="1bsCsw">
+          <node concept="1PaTwC" id="1YRx7E5ZkrA" role="1PaQFQ">
+            <node concept="3oM_SD" id="1YRx7E5ZkrB" role="1PaTwD">
+              <property role="3oM_SC" value="d" />
             </node>
           </node>
         </node>
-        <node concept="1Pa9Pv" id="4VF3Ts5E0Nr" role="1bsCsw">
-          <node concept="1PaTwC" id="4VF3Ts5E0Ns" role="1PaQFQ">
-            <node concept="3oM_SD" id="4VF3Ts5E0Nt" role="1PaTwD">
-              <property role="3oM_SC" value="d" />
+        <node concept="7CXmI" id="1YRx7E5Zkrr" role="lGtFl">
+          <node concept="1TM$A" id="1YRx7E5Zkrv" role="7EUXB">
+            <node concept="2PYRI3" id="1YRx7E5Zkrw" role="3lydEf">
+              <ref role="39XzEq" to="wpo8:22YFFfXzbpt" />
+            </node>
+            <node concept="1DMPye" id="1YRx7E5Zkrx" role="1DMPz9">
+              <property role="1DMPyf" value="Error: This model has no 'mcp tool group' root. Add one to set the prefix of the tool names." />
             </node>
           </node>
         </node>
